@@ -75,34 +75,3 @@ navbar_title: Teaching
     </div>
 </div>
 
-<div class="my-3 bg-white shadow-sm rounded-xl">
-    <h6 class="p-3 mb-0 border-bottom border-gray">
-        Public Outreach
-    </h6>
-
-    <div class="p-3 small">
-
-        <p class="mb-2">
-            <strong>
-                <a href="https://wissenswerkstadt.de/geniale/" target="_blank">
-                    GENIALE Science Festival
-                </a>
-            </strong>, Bielefeld, 2025<br>
-            Designed and presented an
-            <a href="https://blogs.uni-bielefeld.de/blog/crc1646/entry/a05-and-b02-at-geniale" target="_blank">
-                interactive game
-            </a>
-            demonstrating limitations of current vision-language models.
-        </p>
-
-        <p class="mb-0">
-            <strong>Volkshochschule Bielefeld</strong>, 2025<br>
-            Gave a
-            <a href="https://blogs.uni-bielefeld.de/blog/crc1646/entry/was-uns-an-sprache-fasziniert" target="_blank">
-                public talk
-            </a>
-            on creativity and language models.
-        </p>
-
-    </div>
-</div>

@@ -3,7 +3,7 @@
 title: "AraMIP: Extending MIPVU Towards Metaphor Identification in Arabic"
 date: 2026-10-17
 selected: true
-pub: "Proceedings of The Fourth Arabic Natural Language Processing Conference @EMNLP 2026 (to appear) "
+pub: "Proceedings of The Fourth Arabic Natural Language Processing Conference @EMNLP 2026"
 
 authors:
   - Mandar Marathe*
@@ -13,6 +13,7 @@ authors:
   - Ibrahim Baroud*
   - Omar Momen*
 links:
-  code: https://github.com/AraMIP/AraMIP
+  paper: https://aclanthology.org/2026.arabicnlp-main.23/
+  Data: https://github.com/AraMIP/AraMIP
 ---
 

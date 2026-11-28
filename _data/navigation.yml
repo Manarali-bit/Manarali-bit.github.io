@@ -13,3 +13,9 @@ pages:
  # url: /showcase
 - name: Teaching
   url: /teaching
+
+- name: Talks
+  url: /talks
+
+- name: Service
+  url: /service

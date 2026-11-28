@@ -1,5 +1,22 @@
 - year: "2026"
   items:
+    - date: "Nov."
+      text: 'Visited <a href="https://www.rug.nl/research/clcg/research/cl/">GroNLP</a> at the University of Groningen and gave an invited talk. Groningen, the Netherlands.'
+
+    - date: "Nov."
+      text: 'Started my research stay at the <a href="https://liacs.leidenuniv.nl/">Leiden Institute of Advanced Computer Science (LIACS)</a>. Leiden, the Netherlands.'
+
+    - date: "Oct."
+      text: 'Attended <a href="https://2026.emnlp.org/">EMNLP 2026</a> and presented a poster at the <a href="https://arabicnlp2026.sigarab.org/">ArabicNLP Conference</a>. Budapest, Hungary.'
+
+    - date: "Oct."
+      text: 'Attended <a href="https://2026.inlgmeeting.org/">INLG 2026</a> and presented our work on creativity in naming. Utrecht, the Netherlands.'
+    
+    - date: "Oct."
+      text: 'Participated in the citizen science project <a href="https://aktuell.uni-bielefeld.de/2026/09/16/sieker-spricht-und-wir-hoeren-zu/">Sieker spricht und wir hören zu</a> and presented an interactive visual reference game. Bielefeld, Germany.'
+
+    - date: "Sep."
+      text: 'Attended the <a href="https://www.uni-bielefeld.de/fakultaeten/linguistik-literaturwissenschaft/forschung/arbeitsgruppen/germanistische-grammatikf/dgkl2026/">11th International Conference of the German Cognitive Linguistics Association (DGKL/GCLA)</a> and presented an interactive reference game. Bielefeld, Germany.'
     - date: "Aug."
       text: 'Our paper "AraMIP: Extending MIPVU Towards Metaphor Identification in Arabic" was accepted to the <a href="https://arabicnlp2026.sigarab.org/">ArabicNLP Conference</a> @EMNLP 2026. Budapest, Hungary.'
     - date: "Aug."
