@@ -25,16 +25,17 @@ bluesky: https://bsky.app/profile/manarali.bsky.social
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a doctoral researcher in Computational Linguistics at
+    I am a doctoral researcher at
     <a href="https://www.uni-bielefeld.de/">Bielefeld University</a>
     and a member of the
     <a href="https://www.uni-bielefeld.de/sfb/sfb1646/">CRC 1646 ‘Linguistic Creativity in Communication’</a>.
+    I work at the intersection of cognitive science and computational linguistics,
+    focusing on developing cognitively inspired computational models
+    of multimodal reference in interaction.
     My research is supervised by
-    <a href="https://www.techfak.uni-bielefeld.de/~hbuschme/">Hendrik Buschmeier</a>.<br>
-    With a background in cognitive science, I am interested in developing
-    cognitively inspired computational models of multimodal reference in interaction.
-    My broader research interests include vision and language, reinforcement
-    learning, emergent communication, creativity and NeuroAI.
+    <a href="https://www.techfak.uni-bielefeld.de/~hbuschme/">Hendrik Buschmeier</a>.
+    My broader interests include vision and language, reinforcement learning,
+    emergent communication, creativity and NeuroAI.
     I also work on side projects in Arabic NLP.
   </p>
 
@@ -50,9 +51,9 @@ short_bio: >-
     (<a href="https://www.uni-osnabrueck.de/fb8/en/ikw/forschen/forschungsgruppen/natural-language-processing">NLP Group</a>)
     at the <a href="https://www.uni-osnabrueck.de/fb8/en/ikw/">Institute of Cognitive Science</a>
     at Osnabrück University, where I also completed my Master's thesis.
-    My previous research experience includes working as a research assistant at the 
+    My previous experience includes a research assistant position at the
     <a href="https://www.dfki.de/en/web">German Research Center for Artificial Intelligence (DFKI)</a>
-    and completing a research internship at the
+    and a research internship at the
     <a href="https://www.cbs.mpg.de/">Max Planck Institute for Human Cognitive and Brain Sciences</a>.
   </p>
 
